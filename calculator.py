@@ -1,1 +1,25 @@
+# calculator.py
 
+# Step 1: Get user input
+num1 = float(input("Enter first number: "))
+operator = input("Enter operator (+, -, *, /): ")
+num2 = float(input("Enter second number: "))
+
+# Step 2: Determine the operation and calculate result
+if operator == "+":
+    result = num1 + num2
+elif operator == "-":
+    result = num1 - num2
+elif operator == "*":
+    result = num1 * num2
+elif operator == "/":
+    # Step 3: Check for division by zero
+    if num2 != 0:
+        result = num1 / num2
+    else:
+        result = "Error! Division by zero"
+else:
+    result = "Invalid operator"
+
+# Step 4: Display the output
+print("Result:", result)
